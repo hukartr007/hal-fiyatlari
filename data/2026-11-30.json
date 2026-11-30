@@ -6,7 +6,7 @@
    "name": "Antalya",
    "source": "https://www.batiakdeniztv.com/antalya-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
-   "source_date": "2026-11-28",
+   "source_date": "2026-11-30",
    "stale": false,
    "stale_since": null,
    "items": [
@@ -301,9 +301,9 @@
    "name": "Demre",
    "source": "https://www.batiakdeniztv.com/demre-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
-   "source_date": "2026-11-28",
-   "stale": true,
-   "stale_since": "2026-11-28",
+   "source_date": "2026-11-30",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Çarli Biber",
@@ -404,14 +404,16 @@
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 50.0,
-     "max": 50.0
+     "min": 60.0,
+     "max": 60.0,
+     "trend": "up"
     },
     {
      "name": "Silor Salatalık",
      "unit": "kg",
-     "min": 55.0,
-     "max": 55.0
+     "min": 65.0,
+     "max": 65.0,
+     "trend": "up"
     },
     {
      "name": "Patlıcan",
@@ -422,8 +424,9 @@
     {
      "name": "Kabak",
      "unit": "kg",
-     "min": 55.0,
-     "max": 55.0
+     "min": 60.0,
+     "max": 60.0,
+     "trend": "up"
     }
    ]
   },
@@ -658,33 +661,37 @@
    "name": "Gazipaşa",
    "source": "https://www.batiakdeniztv.com/gazipasa-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
-   "source_date": "2026-11-27",
-   "stale": true,
-   "stale_since": "2026-11-26",
+   "source_date": "2026-11-30",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 40.0,
-     "max": 45.0
+     "min": 55.0,
+     "max": 60.0,
+     "trend": "up"
     },
     {
      "name": "Silor",
      "unit": "kg",
-     "min": 50.0,
-     "max": 55.0
+     "min": 60.0,
+     "max": 65.0,
+     "trend": "up"
     },
     {
      "name": "Dikenli Salatalık",
      "unit": "kg",
-     "min": 40.0,
-     "max": 40.0
+     "min": 30.0,
+     "max": 30.0,
+     "trend": "down"
     },
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 35.0,
-     "max": 35.0
+     "min": 30.0,
+     "max": 30.0,
+     "trend": "down"
     },
     {
      "name": "Fasulye",
@@ -695,26 +702,30 @@
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 50.0,
-     "max": 55.0
+     "min": 55.0,
+     "max": 60.0,
+     "trend": "up"
     },
     {
      "name": "Topak Patlıcan",
      "unit": "kg",
-     "min": 55.0,
-     "max": 55.0
+     "min": 60.0,
+     "max": 60.0,
+     "trend": "up"
     },
     {
      "name": "Kabak",
      "unit": "kg",
-     "min": 40.0,
-     "max": 45.0
+     "min": 45.0,
+     "max": 50.0,
+     "trend": "up"
     },
     {
      "name": "Kapya Biber",
      "unit": "kg",
-     "min": 65.0,
-     "max": 75.0
+     "min": 60.0,
+     "max": 70.0,
+     "trend": "down"
     },
     {
      "name": "Dolmalık Biber",
@@ -792,27 +803,30 @@
    "name": "Muğla (Fethiye)",
    "source": "https://www.batiakdeniztv.com/mugla-fethiye-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com, Fethiye Karaçulha Toptancı Hali",
-   "source_date": "2026-11-26",
-   "stale": true,
-   "stale_since": "2026-11-26",
+   "source_date": "2026-11-30",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 40.0,
-     "max": 55.0
+     "min": 35.0,
+     "max": 45.0,
+     "trend": "down"
     },
     {
      "name": "Domates Diğer",
      "unit": "kg",
-     "min": 30.0,
-     "max": 30.0
+     "min": 20.0,
+     "max": 20.0,
+     "trend": "down"
     },
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 45.0,
-     "max": 45.0
+     "min": 55.0,
+     "max": 55.0,
+     "trend": "up"
     },
     {
      "name": "Kabak",
@@ -823,14 +837,16 @@
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 40.0,
-     "max": 50.0
+     "min": 55.0,
+     "max": 55.0,
+     "trend": "up"
     },
     {
      "name": "Fasulye",
      "unit": "kg",
-     "min": 60.0,
-     "max": 60.0
+     "min": 80.0,
+     "max": 80.0,
+     "trend": "up"
     },
     {
      "name": "Biber Sivri",
