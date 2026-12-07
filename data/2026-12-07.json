@@ -244,8 +244,8 @@
    "source": "https://www.batiakdeniztv.com/serik-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-05",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Domates",
@@ -298,14 +298,16 @@
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 80.0,
-     "max": 80.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Silor",
      "unit": "kg",
-     "min": 85.0,
-     "max": 85.0
+     "min": 100.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Patlıcan",
