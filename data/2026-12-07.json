@@ -907,14 +907,15 @@
    "source": "https://www.batiakdeniztv.com/mugla-fethiye-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com, Fethiye Karaçulha Toptancı Hali",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-02",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 35.0,
-     "max": 45.0
+     "min": 40.0,
+     "max": 50.0,
+     "trend": "up"
     },
     {
      "name": "Domates Diğer",
@@ -925,26 +926,30 @@
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 60.0,
-     "max": 65.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Kabak",
      "unit": "kg",
      "min": 60.0,
-     "max": 60.0
+     "max": 65.0,
+     "trend": "up"
     },
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 55.0,
-     "max": 60.0
+     "min": 60.0,
+     "max": 65.0,
+     "trend": "up"
     },
     {
      "name": "Fasulye",
      "unit": "kg",
-     "min": 80.0,
-     "max": 80.0
+     "min": 100.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Biber Sivri",
