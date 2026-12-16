@@ -7,20 +7,22 @@
    "source": "https://www.batiakdeniztv.com/antalya-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-15",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 40.0,
-     "max": 50.0
+     "min": 70.0,
+     "max": 80.0,
+     "trend": "up"
     },
     {
      "name": "Kokteyl Domates",
      "unit": "kg",
-     "min": 55.0,
-     "max": 65.0
+     "min": 80.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Sivri Biber",
@@ -31,14 +33,16 @@
     {
      "name": "Kıl Sivri Biber",
      "unit": "kg",
-     "min": 100.0,
-     "max": 100.0
+     "min": 110.0,
+     "max": 110.0,
+     "trend": "up"
     },
     {
      "name": "Sivri Biber (Kılçık)",
      "unit": "kg",
-     "min": 120.0,
-     "max": 120.0
+     "min": 130.0,
+     "max": 130.0,
+     "trend": "up"
     },
     {
      "name": "Çarli Biber",
@@ -49,38 +53,44 @@
     {
      "name": "Dolmalık Biber",
      "unit": "kg",
-     "min": 75.0,
-     "max": 75.0
+     "min": 85.0,
+     "max": 85.0,
+     "trend": "up"
     },
     {
      "name": "Üç Burun Köy Biberi",
      "unit": "kg",
-     "min": 75.0,
-     "max": 75.0
+     "min": 85.0,
+     "max": 85.0,
+     "trend": "up"
     },
     {
      "name": "Kapya Biber",
      "unit": "kg",
-     "min": 90.0,
-     "max": 90.0
+     "min": 100.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Şili Kırmızı",
      "unit": "kg",
-     "min": 125.0,
-     "max": 125.0
+     "min": 140.0,
+     "max": 140.0,
+     "trend": "up"
     },
     {
      "name": "Şili Yeşil",
      "unit": "kg",
-     "min": 90.0,
-     "max": 90.0
+     "min": 100.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 80.0,
-     "max": 80.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Kabak",
@@ -97,6 +107,13 @@
     {
      "name": "Salatalık",
      "unit": "kg",
+     "min": 80.0,
+     "max": 80.0,
+     "trend": "down"
+    },
+    {
+     "name": "Salatalık ( Silor )",
+     "unit": "kg",
      "min": 90.0,
      "max": 90.0
     },
@@ -109,8 +126,9 @@
     {
      "name": "Kaliforniya Sarı",
      "unit": "kg",
-     "min": 110.0,
-     "max": 110.0
+     "min": 150.0,
+     "max": 150.0,
+     "trend": "up"
     }
    ]
   },
@@ -120,26 +138,29 @@
    "source": "https://www.batiakdeniztv.com/kumluca-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-15",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 55.0,
-     "max": 65.0
+     "min": 70.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Yuvarlak Domates",
      "unit": "kg",
-     "min": 70.0,
-     "max": 80.0
+     "min": 80.0,
+     "max": 110.0,
+     "trend": "up"
     },
     {
      "name": "Oval Domates",
      "unit": "kg",
-     "min": 70.0,
-     "max": 80.0
+     "min": 80.0,
+     "max": 110.0,
+     "trend": "up"
     },
     {
      "name": "Çarli Biber",
@@ -168,20 +189,23 @@
     {
      "name": "Üçburun Köy Biberi",
      "unit": "kg",
-     "min": 70.0,
-     "max": 70.0
+     "min": 80.0,
+     "max": 80.0,
+     "trend": "up"
     },
     {
      "name": "Dolma Biber",
      "unit": "kg",
-     "min": 70.0,
-     "max": 70.0
+     "min": 80.0,
+     "max": 80.0,
+     "trend": "up"
     },
     {
      "name": "Kapya Biber",
      "unit": "kg",
-     "min": 85.0,
-     "max": 85.0
+     "min": 95.0,
+     "max": 95.0,
+     "trend": "up"
     },
     {
      "name": "Şili Biber Kırmızı",
@@ -216,8 +240,9 @@
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 75.0,
-     "max": 75.0
+     "min": 80.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Kabak",
@@ -233,20 +258,22 @@
    "source": "https://www.batiakdeniztv.com/serik-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-15",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 55.0,
-     "max": 55.0
+     "min": 80.0,
+     "max": 80.0,
+     "trend": "up"
     },
     {
      "name": "Domates Kokteyl",
      "unit": "kg",
-     "min": 70.0,
-     "max": 70.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Sivri Biber",
@@ -257,14 +284,16 @@
     {
      "name": "Kılçık Biber",
      "unit": "kg",
-     "min": 120.0,
-     "max": 120.0
+     "min": 130.0,
+     "max": 130.0,
+     "trend": "up"
     },
     {
      "name": "Dolma Biber",
      "unit": "kg",
-     "min": 75.0,
-     "max": 75.0
+     "min": 85.0,
+     "max": 85.0,
+     "trend": "up"
     },
     {
      "name": "Çarli Biber",
@@ -275,32 +304,37 @@
     {
      "name": "Üç Burun Köy Biberi",
      "unit": "kg",
-     "min": 75.0,
-     "max": 75.0
+     "min": 85.0,
+     "max": 85.0,
+     "trend": "up"
     },
     {
      "name": "Kapya",
      "unit": "kg",
-     "min": 90.0,
-     "max": 90.0
+     "min": 100.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 90.0,
-     "max": 90.0
+     "min": 80.0,
+     "max": 80.0,
+     "trend": "down"
     },
     {
      "name": "Silor",
      "unit": "kg",
-     "min": 100.0,
-     "max": 100.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "down"
     },
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 80.0,
-     "max": 80.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Kabak",
@@ -322,110 +356,139 @@
    "source": "https://www.batiakdeniztv.com/demre-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-10",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Çarli Biber",
      "unit": "kg",
-     "min": 27.0,
-     "max": 27.0
+     "min": 45.0,
+     "max": 45.0,
+     "trend": "up"
     },
     {
      "name": "Acı Çarli Biber",
      "unit": "kg",
-     "min": 75.0,
-     "max": 75.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Sivri Biber",
      "unit": "kg",
-     "min": 42.0,
-     "max": 42.0
+     "min": 57.0,
+     "max": 57.0,
+     "trend": "up"
     },
     {
      "name": "Kıl Sivri Biber",
+     "unit": "kg",
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
+    },
+    {
+     "name": "Kılçık Sivri Biber",
+     "unit": "kg",
+     "min": 110.0,
+     "max": 110.0,
+     "trend": "up"
+    },
+    {
+     "name": "Üçburun Köy B",
+     "unit": "kg",
+     "min": 70.0,
+     "max": 70.0,
+     "trend": "up"
+    },
+    {
+     "name": "Yeşil Dolma B",
+     "unit": "kg",
+     "min": 70.0,
+     "max": 70.0,
+     "trend": "up"
+    },
+    {
+     "name": "Kapya Biber",
+     "unit": "kg",
+     "min": 80.0,
+     "max": 80.0,
+     "trend": "up"
+    },
+    {
+     "name": "Şili Kırmızı",
+     "unit": "kg",
+     "min": 120.0,
+     "max": 120.0,
+     "trend": "up"
+    },
+    {
+     "name": "Şili Yeşil",
+     "unit": "kg",
+     "min": 85.0,
+     "max": 85.0,
+     "trend": "up"
+    },
+    {
+     "name": "Macar Çarli",
+     "unit": "kg",
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
+    },
+    {
+     "name": "Macar Dolma",
+     "unit": "kg",
+     "min": 45.0,
+     "max": 45.0,
+     "trend": "up"
+    },
+    {
+     "name": "Kampari",
+     "unit": "kg",
+     "min": 60.0,
+     "max": 60.0,
+     "trend": "up"
+    },
+    {
+     "name": "Californiya Sarı",
+     "unit": "kg",
+     "min": 110.0,
+     "max": 110.0
+    },
+    {
+     "name": "California Kırmızı",
      "unit": "kg",
      "min": 80.0,
      "max": 80.0
     },
     {
-     "name": "Kılçık Sivri Biber",
-     "unit": "kg",
-     "min": 100.0,
-     "max": 100.0
-    },
-    {
-     "name": "Üçburun Köy B",
-     "unit": "kg",
-     "min": 50.0,
-     "max": 50.0
-    },
-    {
-     "name": "Yeşil Dolma B",
-     "unit": "kg",
-     "min": 42.0,
-     "max": 42.0
-    },
-    {
-     "name": "Kapya Biber",
-     "unit": "kg",
-     "min": 67.0,
-     "max": 67.0
-    },
-    {
-     "name": "Şili Kırmızı",
-     "unit": "kg",
-     "min": 100.0,
-     "max": 100.0
-    },
-    {
-     "name": "Şili Yeşil",
-     "unit": "kg",
-     "min": 65.0,
-     "max": 65.0
-    },
-    {
-     "name": "Macar Çarli",
-     "unit": "kg",
-     "min": 72.0,
-     "max": 72.0
-    },
-    {
-     "name": "Macar Dolma",
-     "unit": "kg",
-     "min": 20.0,
-     "max": 20.0
-    },
-    {
-     "name": "Kampari",
-     "unit": "kg",
-     "min": 45.0,
-     "max": 45.0
-    },
-    {
      "name": "Domates",
      "unit": "kg",
-     "min": 50.0,
-     "max": 60.0
+     "min": 55.0,
+     "max": 65.0,
+     "trend": "up"
     },
     {
      "name": "Salkım Domates",
      "unit": "kg",
-     "min": 55.0,
-     "max": 65.0
+     "min": 60.0,
+     "max": 75.0,
+     "trend": "up"
     },
     {
      "name": "Domates Oval",
      "unit": "kg",
-     "min": 60.0,
-     "max": 70.0
+     "min": 70.0,
+     "max": 80.0,
+     "trend": "up"
     },
     {
      "name": "Salkito Kokteyl D",
      "unit": "kg",
-     "min": 70.0,
-     "max": 70.0
+     "min": 80.0,
+     "max": 80.0,
+     "trend": "up"
     },
     {
      "name": "Salatalık",
@@ -442,8 +505,9 @@
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 70.0,
-     "max": 70.0
+     "min": 75.0,
+     "max": 75.0,
+     "trend": "up"
     },
     {
      "name": "Kabak",
@@ -703,20 +767,22 @@
    "source": "https://www.batiakdeniztv.com/gazipasa-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-15",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 85.0,
-     "max": 90.0
+     "min": 75.0,
+     "max": 80.0,
+     "trend": "down"
     },
     {
      "name": "Silor",
      "unit": "kg",
-     "min": 95.0,
-     "max": 100.0
+     "min": 85.0,
+     "max": 90.0,
+     "trend": "down"
     },
     {
      "name": "Dikenli Salatalık",
@@ -727,8 +793,9 @@
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 45.0,
-     "max": 45.0
+     "min": 60.0,
+     "max": 60.0,
+     "trend": "up"
     },
     {
      "name": "Fasulye",
@@ -739,14 +806,16 @@
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 75.0,
-     "max": 80.0
+     "min": 85.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Topak Patlıcan",
      "unit": "kg",
-     "min": 80.0,
-     "max": 80.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Kabak",
@@ -757,20 +826,23 @@
     {
      "name": "Kapya Biber",
      "unit": "kg",
-     "min": 80.0,
-     "max": 90.0
+     "min": 90.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Dolmalık Biber",
      "unit": "kg",
-     "min": 75.0,
-     "max": 75.0
+     "min": 85.0,
+     "max": 85.0,
+     "trend": "up"
     },
     {
      "name": "Köy Biberi",
      "unit": "kg",
-     "min": 75.0,
-     "max": 75.0
+     "min": 85.0,
+     "max": 85.0,
+     "trend": "up"
     },
     {
      "name": "Sivri Biber",
@@ -787,8 +859,9 @@
     {
      "name": "Kıl Sivri Biber",
      "unit": "kg",
-     "min": 120.0,
-     "max": 120.0
+     "min": 130.0,
+     "max": 130.0,
+     "trend": "up"
     }
    ]
   },
@@ -798,32 +871,36 @@
    "source": "https://www.batiakdeniztv.com/alanya-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com (resmi bülten değil)",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-15",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 87.0,
-     "max": 87.0
+     "min": 75.0,
+     "max": 75.0,
+     "trend": "down"
     },
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 45.0,
-     "max": 45.0
+     "min": 60.0,
+     "max": 60.0,
+     "trend": "up"
     },
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 80.0,
-     "max": 80.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Topak Patlıcan",
      "unit": "kg",
-     "min": 80.0,
-     "max": 80.0
+     "min": 90.0,
+     "max": 90.0,
+     "trend": "up"
     }
    ]
   },
@@ -833,56 +910,64 @@
    "source": "https://www.batiakdeniztv.com/mugla-fethiye-hal-fiyatlari",
    "note": "Kaynak: batiakdeniztv.com, Fethiye Karaçulha Toptancı Hali",
    "source_date": null,
-   "stale": true,
-   "stale_since": "2026-12-10",
+   "stale": false,
+   "stale_since": null,
    "items": [
     {
      "name": "Domates",
      "unit": "kg",
-     "min": 50.0,
-     "max": 60.0
+     "min": 70.0,
+     "max": 90.0,
+     "trend": "up"
     },
     {
      "name": "Domates Diğer",
      "unit": "kg",
-     "min": 30.0,
-     "max": 30.0
+     "min": 50.0,
+     "max": 50.0,
+     "trend": "up"
     },
     {
      "name": "Salatalık",
      "unit": "kg",
-     "min": 90.0,
-     "max": 90.0
+     "min": 80.0,
+     "max": 90.0,
+     "trend": "down"
     },
     {
      "name": "Kabak",
      "unit": "kg",
      "min": 70.0,
-     "max": 70.0
+     "max": 75.0,
+     "trend": "up"
     },
     {
      "name": "Patlıcan",
      "unit": "kg",
-     "min": 70.0,
-     "max": 70.0
+     "min": 80.0,
+     "max": 100.0,
+     "trend": "up"
     },
     {
      "name": "Fasulye",
      "unit": "kg",
-     "min": 100.0,
-     "max": 100.0
+     "min": 120.0,
+     "max": 120.0,
+     "trend": "up"
     },
     {
      "name": "Biber Sivri",
      "unit": "kg",
-     "min": 45.0,
-     "max": 45.0
+     "min": 60.0,
+     "max": 60.0,
+     "trend": "up"
     },
     {
      "name": "Biber Çarliston",
      "unit": "kg",
-     "min": 30.0,
-     "max": 30.0
+     "min": 45.0,
+     "max": 45.0,
+     "trend": "up"
     },
     {
      "name": "Havuç",
